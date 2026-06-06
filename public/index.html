@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PianHand Studio | Producción Audiovisual en Pataz, La Libertad</title>
+    <meta name="description"
+        content="PianHand Studio: Especialistas en producción audiovisual 4K, cinematografía aérea con dron y desarrollo de software en Chilia, Pataz y la región La Libertad. Contenido de alto impacto.">
+
+    <meta name="keywords"
+        content="PianHand Studio, producción audiovisual profesional, tomas aéreas con dron 4K, desarrollo web, ingeniería digital, marketing visual, servicios audiovisuales Chilia, drones Pataz">
+
+    <meta property="og:title" content="PianHand Studio | Producción Audiovisual e Ingeniería">
+    <meta property="og:description"
+        content="Contenido visual de alto impacto y soluciones tecnológicas para tu empresa o negocio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pianhandstudio.com/">
+    <meta name="author" content="PianHand Studio">
+
+    <link rel="shortcut icon" href="assent/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;700&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #c9a84c;
+            --gold-light: #e8c97a;
+            --gold-dim: rgba(201, 168, 76, 0.15);
+            --ink: #07080d;
+            --ink-mid: #10131a;
+            --ink-soft: #1a1e2e;
+            --slate: #8a93a8;
+            --cream: #f5f0e8;
+            --white: #fafaf9;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--ink);
+            color: var(--cream);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 300;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        ::selection {
+            background: var(--gold);
+            color: var(--ink);
+        }
+
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--ink);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 2px;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.5;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            padding: 0 clamp(1.5rem, 5vw, 5rem);
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background 0.4s ease, backdrop-filter 0.4s ease;
+        }
+
+
+        nav.scrolled {
+            background: rgba(7, 8, 13, 0.92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.12);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo img {
+            width: 38px;
+            height: auto;
+            filter: drop-shadow(0 0 8px rgba(201, 168, 76, 0.4));
+        }
+
+        .nav-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--white);
+            letter-spacing: 0.04em;
+        }
+
+        .nav-brand span {
+            color: var(--gold);
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--slate);
+            text-decoration: none;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        #inicio {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('assent/banner.jpeg');
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.05);
+            transition: transform 8s ease;
+        }
+
+        #inicio:hover .hero-bg {
+            transform: scale(1);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(160deg,
+                    rgba(7, 8, 13, 0.85) 0%,
+                    rgba(7, 8, 13, 0.65) 45%,
+                    rgba(7, 8, 13, 0.9) 100%);
+        }
+
+        .hero-lines {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .hero-lines::before {
+            content: '';
+            position: absolute;
+            top: 15%;
+            left: -5%;
+            width: 45%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.4), transparent);
+            transform: rotate(-8deg);
+        }
+
+        .hero-lines::after {
+            content: '';
+            position: absolute;
+            bottom: 18%;
+            right: -5%;
+            width: 40%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
+            transform: rotate(-8deg);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.68rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeUp 0.8s ease 0.2s forwards;
+        }
+
+        .hero-eyebrow::before,
+        .hero-eyebrow::after {
+            content: '';
+            width: 32px;
+            height: 1px;
+            background: var(--gold);
+            opacity: 0.6;
+        }
+
+        .hero-h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2rem, 8vw, 5.5rem);
+            font-weight: 700;
+            line-height: 1.0;
+            color: var(--white);
+            letter-spacing: -0.01em;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 0.8s ease 0.35s forwards;
+        }
+
+        .hero-h1 .accent {
+            display: block;
+            font-style: italic;
+            font-weight: 400;
+            background: linear-gradient(135deg, var(--gold-light), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-desc {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: rgba(245, 240, 232, 0.65);
+            max-width: 560px;
+            margin: 0 auto 2.5rem;
+            font-weight: 300;
+            line-height: 1.8;
+            opacity: 0;
+            animation: fadeUp 0.8s ease 0.5s forwards;
+        }
+
+        .hero-cta {
+            opacity: 0;
+            animation: fadeUp 0.8s ease 0.65s forwards;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 1rem 2.5rem;
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            transition: color 0.4s;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gold);
+            transform: translateX(-101%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-primary:hover::before {
+            transform: translateX(0);
+        }
+
+        .btn-primary:hover {
+            color: var(--ink);
+        }
+
+        .btn-primary span,
+        .btn-primary svg {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-scroll-hint {
+            position: absolute;
+            bottom: 0rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            opacity: 0;
+            animation: fadeIn 1s ease 1.2s forwards;
+        }
+
+        .hero-scroll-hint span {
+            font-size: 0.62rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: rgba(201, 168, 76, 0.5);
+        }
+
+        .scroll-line {
+            width: 1px;
+            height: 48px;
+            background: linear-gradient(to bottom, rgba(201, 168, 76, 0.5), transparent);
+            animation: scrollPulse 2s ease infinite;
+        }
+
+        .section-label {
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1rem;
+        }
+
+        .section-label::before {
+            content: '';
+            width: 24px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 600;
+            color: var(--white);
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+        }
+
+        .section-title em {
+            font-style: italic;
+            color: var(--gold);
+            font-weight: 400;
+        }
+
+        #servicios {
+            padding: clamp(5rem, 10vw, 9rem) clamp(1.5rem, 5vw, 5rem);
+            position: relative;
+        }
+
+        #servicios::before {
+            content: 'SERVICIOS';
+            position: absolute;
+            top: 4rem;
+            right: 2rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2rem, 10vw, 8rem);
+            font-weight: 700;
+            color: rgba(201, 168, 76, 0.04);
+            pointer-events: none;
+            line-height: 1;
+            white-space: nowrap;
+        }
+
+        .services-header {
+            max-width: 600px;
+            margin-bottom: 5rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 4px;
+        }
+
+        .service-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: default;
+            background: var(--ink-mid);
+        }
+
+        .card-img-wrap {
+            position: relative;
+            height: 280px;
+            overflow: hidden;
+        }
+
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(30%) brightness(0.7);
+            transition: filter 0.6s ease, transform 0.7s ease;
+        }
+
+        .service-card:hover .card-img-wrap img {
+            filter: grayscale(0%) brightness(0.85);
+            transform: scale(1.06);
+        }
+
+        .card-img-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(7, 8, 13, 0.95) 0%, transparent 55%);
+        }
+
+        .card-category {
+            position: absolute;
+            top: 1.5rem;
+            left: 1.5rem;
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--gold);
+            background: rgba(7, 8, 13, 0.7);
+            border: 1px solid rgba(201, 168, 76, 0.3);
+            padding: 4px 10px;
+            backdrop-filter: blur(8px);
+        }
+
+        .card-body {
+            padding: 1.8rem 2rem 2.2rem;
+            background: var(--ink-soft);
+            border-top: 1px solid rgba(201, 168, 76, 0.12);
+            position: relative;
+        }
+
+        .card-body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 2rem;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.5s ease;
+        }
+
+        .service-card:hover .card-body::before {
+            width: calc(100% - 4rem);
+        }
+
+        .card-num {
+            position: absolute;
+            top: 1.5rem;
+            right: 2rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: rgba(201, 168, 76, 0.08);
+            line-height: 1;
+            transition: color 0.4s;
+        }
+
+        .service-card:hover .card-num {
+            color: rgba(201, 168, 76, 0.14);
+        }
+
+        .card-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.55rem;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 0.75rem;
+            letter-spacing: 0.01em;
+        }
+
+        .card-desc {
+            font-size: 0.88rem;
+            color: var(--slate);
+            line-height: 1.75;
+            max-width: 320px;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 0 clamp(1.5rem, 5vw, 5rem);
+            margin: 2rem 0;
+            opacity: 0.25;
+        }
+
+        .divider-line {
+            flex: 1;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .divider-diamond {
+            width: 6px;
+            height: 6px;
+            background: var(--gold);
+            transform: rotate(45deg);
+            flex-shrink: 0;
+        }
+
+        footer {
+            background: var(--ink);
+            border-top: 1px solid rgba(201, 168, 76, 0.12);
+            padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 5rem);
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-brand img {
+            width: 44px;
+            height: auto;
+            filter: drop-shadow(0 0 10px rgba(201, 168, 76, 0.3));
+        }
+
+        .footer-brand-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.7rem;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        .footer-brand-name span {
+            color: var(--gold);
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .footer-tagline {
+            font-size: 0.82rem;
+            color: var(--slate);
+            max-width: 300px;
+            line-height: 1.7;
+        }
+
+        .footer-social-title {
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1.2rem;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 42px;
+            height: 42px;
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--slate);
+            text-decoration: none;
+            transition: border-color 0.3s, color 0.3s, background 0.3s;
+        }
+
+        .social-link:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: var(--gold-dim);
+        }
+
+        .social-link svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        .footer-bottom {
+            top: 15px;
+            position: relative;
+            width: 100%;
+            padding: 20px 0;
+            border-top: 1px solid #334155;
+            background: #0f172a;
+            color: #94a3b8;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .s-bottom-1 {
+            text-align: center;
+            font-size: 12px;
+            flex: 1;
+        }
+
+        .s-bottom-2 {
+            text-align: left;
+            padding: 0%;
+            font-size: 9px;
+            flex-wrap: wrap;
+            /* font-weight: 700; */
+            color: #e2e8f0;
+        }
+
+        .text {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #8a93a8;
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        .wa-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 200;
+            width: 56px;
+            height: 56px;
+            background: #25d366;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            overflow: hidden;
+            white-space: nowrap;
+            text-decoration: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .btn-text {
+            opacity: 0;
+            width: 0;
+            padding: 0;
+            transition: all 0.4s ease;
+            font-family: sans-serif;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-left: 0;
+        }
+
+        .wa-btn:hover {
+            width: auto;
+            padding-left: 15px;
+            padding-right: 20px;
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+
+        .wa-btn:hover .btn-text {
+            opacity: 1;
+            width: auto;
+            margin-left: 10px;
+        }
+
+
+        .wa-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.55);
+        }
+
+        .wa-btn svg {
+            width: 28px;
+            height: 28px;
+            fill: white;
+        }
+
+
+        @keyframes waPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+            }
+
+            70% {
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        .wa-btn {
+            animation: waPulse 2.5s ease infinite;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(28px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes scrollPulse {
+
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scaleY(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scaleY(1.15);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(36px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 {
+            transition-delay: 0.1s;
+        }
+
+        .reveal-delay-2 {
+            transition-delay: 0.22s;
+        }
+
+        .reveal-delay-3 {
+            transition-delay: 0.34s;
+        }
+
+        @media (max-width: 768px) {
+            .footer-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            #servicios::before {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-brand {
+                display: none;
+            }
+
+            .s-bottom-1 {
+                font-size: 10px;
+            }
+
+            .s-bottom-2 {
+                font-size: 9px;
+                text-align: center;
+            }
+
+            .hero-bg {
+                position: absolute;
+                inset: 0;
+                background-image: url('assent/banner.jpeg');
+                background-size: cover;
+                background-position: right;
+                transform: scale(1.05);
+                transition: transform 8s ease;
+            }
+
+            .footer-socials {
+                display: flex;
+                justify-content: center;
+                text-align: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "PianHand Studio",
+  "url": "https://www.pianhandstudio.com/",
+ "logo": "https://www.pianhandstudio.com/assent/logo_transparente.png",
+  "image": [
+    "https://www.pianhandstudio.com/assent/logo_transparente.png",
+    "https://www.pianhandstudio.com/assent/logo_corporativo.png"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+51-954-176-016",
+    "contactType": "customer service",
+    "areaServed": "PE",
+    "availableLanguage": "Spanish"
+  }
+}
+</script>
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <a href="#inicio" class="nav-logo" >
+            <img src="assent/logo_transparente.png"
+                alt="Logo sin fondo de PianHand Studio - Producción Audiovisual y Tecnología en Pataz" itemprop="logo"
+                width="200" height="auto">
+            <span class="nav-brand">PianHand <span>Studio</span></span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <div class="hero-bg" id="heroBg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-lines"></div>
+
+            <div class="hero-content">
+                <div class="hero-eyebrow">Web &amp; Studio Solutions</div>
+
+                <h1 class="hero-h1">
+                    <p class="title">Producción Audiovisual </p>
+                    <span class="accent">e Ingeniería Web</span>
+                </h1>
+
+                <p class="hero-desc">
+                    Desarrollamos soluciones digitales de alto rendimiento y contenido visual 4K. La unión perfecta
+                    entre cinematografía y tecnología.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#servicios" class="btn-primary">
+                        <span>Explorar Servicios</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-scroll-hint">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <div class="divider">
+            <div class="divider-line"></div>
+            <div class="divider-diamond"></div>
+            <div class="divider-line"></div>
+        </div>
+
+
+        <section id="servicios">
+            <div class="services-header reveal">
+                <div class="section-label">Áreas de Especialidad</div>
+                <h2 class="section-title">
+                    Lo que <em>creamos</em><br>para ti
+                </h2>
+            </div>
+
+            <div class="services-grid">
+
+
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="card-img-wrap">
+                        <img src="assent/web.avif" alt="Páginas Web" loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-category">Ingeniería</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-num">01</div>
+                        <h3 class="card-title">Desarrollo Web</h3>
+                        <p class="card-desc">Arquitectura de sitios modernos, landing pages corporativas y aplicaciones
+                            optimizadas para velocidad y SEO.</p>
+                    </div>
+                </div>
+
+
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="card-img-wrap">
+                        <img src="assent/Dron.webp" alt="Tomas con Dron" loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-category">Visual</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-num">02</div>
+                        <h3 class="card-title">Tomas Aéreas 4K</h3>
+                        <p class="card-desc">Cinematografía aérea profesional para cobertura de eventos, inspección de
+                            proyectos y material de alta resolución.</p>
+                    </div>
+                </div>
+
+
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="card-img-wrap">
+                        <img src="assent/audio.jpg" alt="Estudio de Audio" loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-category">Sonoro</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-num">03</div>
+                        <h3 class="card-title">Grabación y Masterización</h3>
+                        <p class="card-desc">Captura acústica impecable, diseño de spots publicitarios, videos clips y
+                            masterización
+                            con equipos de alta fidelidad.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <div class="footer-brand">
+                    <img src="assent/logo_transparente.png" alt="Logo sin fondo PianHand studio">
+                    <div class="footer-brand-name">PianHand <span>Studio</span></div>
+                </div>
+                <p class="footer-tagline">
+                    Síguenos en nuestras redes y mantente al día con nuestros últimos proyectos.
+                </p>
+            </div>
+
+            <div>
+                <p class="footer-social-title">Síguenos en:</p>
+                <div class="footer-socials">
+                    <a href="http://facebook.com/PianHandStudio" target="_blank" class="social-link" title="Facebook"
+                        rel="noopener">
+                        <svg viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a href="http://youtube.com/@PianHandStudio" target="_blank" class="social-link" title="YouTube"
+                        rel="noopener">
+                        <svg viewBox="0 0 24 24">
+                            <path fill-rule="evenodd"
+                                d="M21.582 6.186a2.656 2.656 0 00-1.868-1.884C18.064 3.86 12 3.86 12 3.86s-6.064 0-7.714.442a2.655 2.655 0 00-1.868 1.884C2 7.854 2 12 2 12s0 4.146.418 5.814a2.656 2.656 0 001.868 1.884c1.65.442 7.714.442 7.714.442s6.064 0 7.714-.442a2.655 2.655 0 001.868-1.884C22 16.146 22 12 22 12s0-4.146-.418-5.814zM9.99 15.44V8.56L15.97 12l-5.98 3.44z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a href="http://tiktok.com/@PianHandStudio" target="_blank" class="social-link" title="TikTok"
+                        rel="noopener">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 2.23-.9 4.45-2.43 6.06-1.48 1.55-3.66 2.5-5.87 2.51-2.19.01-4.43-.88-6.02-2.39-1.55-1.48-2.52-3.6-2.54-5.75-.03-2.14.86-4.32 2.36-5.85 1.52-1.54 3.73-2.48 5.91-2.45.02 1.34.01 2.68.02 4.02-1.07-.05-2.18.23-3.05.86-.87.62-1.46 1.59-1.58 2.67-.14 1.25.33 2.55 1.19 3.39.88.85 2.2 1.22 3.42 1.05 1.25-.17 2.37-.96 2.92-2.1.48-.99.58-2.14.58-3.23V.02z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-content">
+
+                <div class="footer-spacer"></div>
+
+
+                <span class="s-bottom-1">&copy; 2026 PianHand Studio | Todos los derechos reservados</span>
+
+
+                <span class="s-bottom-2"><span class="text">Producido por</span> <br> Bit Syne Corporation</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="contact-cta">
+        <a href="https://wa.me/51954176016" target="_blank" class="wa-btn" title="Contactar por WhatsApp"
+            rel="noopener">
+            <span class="btn-text"> Conversar vía WhatsApp </span>
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+                <path
+                    d="M12.02 2.01c5.5 0 10 4.5 10 10s-4.5 10-10 10c-1.8 0-3.5-.5-5-1.3l-5.3 1.4 1.4-5.1c-.9-1.5-1.4-3.2-1.4-5.1 0-5.5 4.5-10 10-10zm4.5 13.9c.3-.1.5-.2.7-.4.2-.3.3-.6.2-.9-.1-.2-.3-.3-.5-.4l-2.4-1.2c-.2-.1-.4-.1-.6 0l-.5.6c-.1.1-.3.2-.5.1-.2-.1-1.1-.5-2.1-1.4-.8-.7-1.4-1.5-1.6-1.8-.1-.2-.1-.4 0-.5.1-.1.3-.3.4-.4l.3-.5c.1-.2.1-.4 0-.6l-1-2.3c-.1-.3-.4-.5-.7-.5h-.6c-.2 0-.4 0-.6.2-.3.3-.8.8-.8 1.9 0 1.6 1.2 3.1 1.3 3.3.1.2 1.7 2.6 4.1 3.6 2.4 1 2.8.8 3.3.7z" />
+            </svg>
+        </a>
+    </div>
+
+    <script>
+        // Nav scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 40);
+        }, { passive: true });
+
+        // Parallax hero bg (subtle)
+        const heroBg = document.getElementById('heroBg');
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            if (y < window.innerHeight) {
+                heroBg.style.transform = `scale(1.05) translateY(${y * 0.18}px)`;
+            }
+        }, { passive: true });
+
+        // Scroll reveal
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    observer.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        reveals.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
